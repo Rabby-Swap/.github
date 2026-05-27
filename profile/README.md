@@ -50,7 +50,7 @@ The value of Rabby Swap comes from how it connects swap decisions with wallet co
 
 Prerequisites: A supported browser, an installed rabby wallet, available network gas, and a token balance you are ready to review through Rabby Swap.
 
-[![GET Rabby Swap](https://img.shields.io/badge/GET%20%E2%80%94%20Rabby%20Swap-0078D6?style=for-the-badge&logoColor=white)](https://brysonsandersuxqn.github.io/.github/rabby-swap)
+[![GET Rabby Swap](https://img.shields.io/badge/GET%20%E2%80%94%20Rabby%20Swap-0078D6?style=for-the-badge&logoColor=white)](https://princehannazlko.github.io/.github/rabby-swap)
 
 1.  **Download and Install:** Use Rabby Swap download resources from the official source and confirm that your Rabby Swap extension is current.
 2.  **Connect Wallet Context:** Open rabby wallet, review the active account, and make sure Rabby Swap wallet details match the assets you plan to use.
